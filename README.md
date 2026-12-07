@@ -90,7 +90,7 @@ python --version
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Farhad0626/Library-Management-System
 ```
 
 Navigate to the project directory:
